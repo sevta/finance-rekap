@@ -1,0 +1,1224 @@
+{
+  "des": {
+    "label": "24 Nov – 24 Des 2026",
+    "gaji": 12000000,
+    "sisa": 1530000,
+    "pos": [
+      {
+        "name": "Gaji",
+        "val": 12000000,
+        "note": null
+      },
+      {
+        "name": "Cicilan tetap",
+        "val": 1100000,
+        "note": "BCA Rp550.000 + Jago Rp550.000 (di luar paylater)"
+      },
+      {
+        "name": "Biaya tetap",
+        "val": 1240000,
+        "note": "Jajan adek Rp1.000.000 + WiFi Rp240.000"
+      },
+      {
+        "name": "Pengeluaran harian (cash/BCA)",
+        "val": 0,
+        "note": null
+      },
+      {
+        "name": "Belanja SP Paylater Baba",
+        "val": 5482500,
+        "note": "termasuk cicilan HP Poco Rp1.079.000"
+      },
+      {
+        "name": "Belanja SP Paylater Bubun",
+        "val": 2541000,
+        "note": "termasuk jatah anak + istri Rp1.500.000 + cicilan Rp300.000"
+      },
+      {
+        "name": "Belanja Yup Baba",
+        "val": 69500,
+        "note": null
+      },
+      {
+        "name": "Belanja Yup Bubun",
+        "val": 37000,
+        "note": null
+      },
+      {
+        "name": "Tagihan CC BCA (Tartun)",
+        "val": 0,
+        "note": null
+      }
+    ],
+    "kategori": [
+      {
+        "name": "Makanan",
+        "val": 2121500,
+        "pct": 40.4
+      },
+      {
+        "name": "Tagihan",
+        "val": 1290000,
+        "pct": 24.6
+      },
+      {
+        "name": "Rumah Tangga",
+        "val": 798000,
+        "pct": 15.2
+      },
+      {
+        "name": "Kantong Baba",
+        "val": 350000,
+        "pct": 6.7
+      },
+      {
+        "name": "Minuman",
+        "val": 243000,
+        "pct": 4.6
+      },
+      {
+        "name": "Lain-lain",
+        "val": 172000,
+        "pct": 3.3
+      },
+      {
+        "name": "Jajan",
+        "val": 135500,
+        "pct": 2.6
+      },
+      {
+        "name": "Transport",
+        "val": 86000,
+        "pct": 1.6
+      },
+      {
+        "name": "Kesehatan",
+        "val": 55000,
+        "pct": 1
+      }
+    ],
+    "daily": [
+      {
+        "d": "24 Nov",
+        "t": 427500,
+        "items": []
+      },
+      {
+        "d": "25 Nov",
+        "t": 510000,
+        "items": []
+      },
+      {
+        "d": "26 Nov",
+        "t": 73000,
+        "items": []
+      },
+      {
+        "d": "27 Nov",
+        "t": 131000,
+        "items": []
+      },
+      {
+        "d": "28 Nov",
+        "t": 260000,
+        "items": []
+      },
+      {
+        "d": "29 Nov",
+        "t": 237000,
+        "items": []
+      },
+      {
+        "d": "30 Nov",
+        "t": 589000,
+        "items": []
+      },
+      {
+        "d": "1 Des",
+        "t": 361500,
+        "items": []
+      },
+      {
+        "d": "2 Des",
+        "t": 239000,
+        "items": []
+      },
+      {
+        "d": "3 Des",
+        "t": 67000,
+        "items": []
+      },
+      {
+        "d": "4 Des",
+        "t": 101000,
+        "items": []
+      },
+      {
+        "d": "5 Des",
+        "t": 313000,
+        "items": []
+      },
+      {
+        "d": "6 Des",
+        "t": 1578000,
+        "items": []
+      }
+    ],
+    "cicilan": [
+      {
+        "name": "HP Poco (2 unit)",
+        "src": "Shopee Paylater Baba",
+        "val": 1079000,
+        "di": "Belanja SP Baba"
+      },
+      {
+        "name": "HP Poco (1 unit)",
+        "src": "BCA",
+        "val": 550000,
+        "di": "Pos cicilan"
+      },
+      {
+        "name": "Cicilan Jago",
+        "src": "Jago",
+        "val": 550000,
+        "di": "Pos cicilan"
+      },
+      {
+        "name": "Cicilan SP Bubun",
+        "src": "Shopee Paylater Bubun",
+        "val": 300000,
+        "di": "Belanja SP Bubun"
+      }
+    ],
+    "tetap": [
+      {
+        "name": "Jatah istri",
+        "kat": "Keluarga",
+        "val": 500000,
+        "note": "Dibayar SP Bubun"
+      },
+      {
+        "name": "Jatah anak (pampers, susu)",
+        "kat": "Keluarga",
+        "val": 1000000,
+        "note": "Dibayar SP Bubun"
+      },
+      {
+        "name": "Jajan adek",
+        "kat": "Keluarga",
+        "val": 1000000,
+        "note": "Tetap Rp1.000.000/bulan"
+      },
+      {
+        "name": "WiFi",
+        "kat": "Internet",
+        "val": 240000,
+        "note": "Anggaran rutin"
+      }
+    ]
+  },
+  "nov": {
+    "label": "24 Okt – 24 Nov 2026",
+    "gaji": 12000000,
+    "sisa": 1013000,
+    "pos": [
+      {
+        "name": "Gaji",
+        "val": 12000000,
+        "note": null
+      },
+      {
+        "name": "Cicilan tetap",
+        "val": 550000,
+        "note": "BCA (di luar paylater)"
+      },
+      {
+        "name": "Biaya tetap",
+        "val": 1000000,
+        "note": "Jajan adek (WiFi terbayar via SP Baba)"
+      },
+      {
+        "name": "Pengeluaran harian (cash/BCA)",
+        "val": 0,
+        "note": null
+      },
+      {
+        "name": "Belanja SP Paylater Baba",
+        "val": 4846500,
+        "note": "termasuk cicilan HP Poco Rp1.079.000 & internet Rp195.000"
+      },
+      {
+        "name": "Belanja SP Paylater Bubun",
+        "val": 4328500,
+        "note": "termasuk jatah anak + istri Rp1.500.000"
+      },
+      {
+        "name": "Belanja Yup Baba",
+        "val": 86000,
+        "note": null
+      },
+      {
+        "name": "Belanja Yup Bubun",
+        "val": 76000,
+        "note": null
+      },
+      {
+        "name": "Tagihan CC BCA (Tartun)",
+        "val": 100000,
+        "note": null
+      }
+    ],
+    "kategori": [
+      {
+        "name": "Makanan",
+        "val": 2820000,
+        "pct": 41.1
+      },
+      {
+        "name": "Tagihan",
+        "val": 1431000,
+        "pct": 20.9
+      },
+      {
+        "name": "Lain-lain",
+        "val": 965000,
+        "pct": 14.1
+      },
+      {
+        "name": "Rumah Tangga",
+        "val": 512000,
+        "pct": 7.5
+      },
+      {
+        "name": "Kantong Baba",
+        "val": 439000,
+        "pct": 6.4
+      },
+      {
+        "name": "Jajan",
+        "val": 256000,
+        "pct": 3.7
+      },
+      {
+        "name": "Minuman",
+        "val": 214500,
+        "pct": 3.1
+      },
+      {
+        "name": "Transport",
+        "val": 154000,
+        "pct": 2.2
+      },
+      {
+        "name": "Kesehatan",
+        "val": 36500,
+        "pct": 0.5
+      },
+      {
+        "name": "Skincare",
+        "val": 30000,
+        "pct": 0.4
+      }
+    ],
+    "daily": [
+      {
+        "d": "24 Okt",
+        "t": 618000,
+        "items": [
+          {
+            "item": "belanja ayam dll",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 322000
+          },
+          {
+            "item": "beli saos dll di frozen",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 75000
+          },
+          {
+            "item": "liquid",
+            "cat": "Kantong Baba",
+            "src": "SP Baba",
+            "val": 135000
+          },
+          {
+            "item": "padang",
+            "cat": "Makanan",
+            "src": "Yup Baba",
+            "val": 75000
+          },
+          {
+            "item": "roko",
+            "cat": "Lain-lain",
+            "src": "Yup Baba",
+            "val": 11000
+          }
+        ]
+      },
+      {
+        "d": "25 Okt",
+        "t": 375000,
+        "items": [
+          {
+            "item": "belanja bulanan",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 275000
+          },
+          {
+            "item": "seblak",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 75000
+          },
+          {
+            "item": "warung",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 11000
+          },
+          {
+            "item": "seblak",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 14000
+          }
+        ]
+      },
+      {
+        "d": "26 Okt",
+        "t": 621000,
+        "items": [
+          {
+            "item": "beras (3)",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 380000
+          },
+          {
+            "item": "feline2 & beauty3",
+            "cat": "Rumah Tangga",
+            "src": "SP Bubun",
+            "val": 180000
+          },
+          {
+            "item": "minum cireng",
+            "cat": "Minuman",
+            "src": "SP Bubun",
+            "val": 5000
+          },
+          {
+            "item": "parkir",
+            "cat": "Transport",
+            "src": "SP Bubun",
+            "val": 8000
+          },
+          {
+            "item": "seblak",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 13000
+          },
+          {
+            "item": "telur",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 35000
+          }
+        ]
+      },
+      {
+        "d": "27 Okt",
+        "t": 19000,
+        "items": [
+          {
+            "item": "permen kala",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 4000
+          },
+          {
+            "item": "roti",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 15000
+          }
+        ]
+      },
+      {
+        "d": "28 Okt",
+        "t": 218000,
+        "items": [
+          {
+            "item": "adem sari larutan",
+            "cat": "Minuman",
+            "src": "SP Bubun",
+            "val": 12500
+          },
+          {
+            "item": "bensin",
+            "cat": "Transport",
+            "src": "SP Bubun",
+            "val": 35000
+          },
+          {
+            "item": "es klepon coklat",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 12000
+          },
+          {
+            "item": "jambu nanas",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 10000
+          },
+          {
+            "item": "laundry",
+            "cat": "Rumah Tangga",
+            "src": "SP Bubun",
+            "val": 110000
+          },
+          {
+            "item": "sanqua3 roti3",
+            "cat": "Minuman",
+            "src": "SP Bubun",
+            "val": 28000
+          },
+          {
+            "item": "tahu cireng",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 10500
+          }
+        ]
+      },
+      {
+        "d": "29 Okt",
+        "t": 403000,
+        "items": [
+          {
+            "item": "pizza",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 75000
+          },
+          {
+            "item": "cilok",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 10000
+          },
+          {
+            "item": "es teler",
+            "cat": "Minuman",
+            "src": "SP Bubun",
+            "val": 15000
+          },
+          {
+            "item": "prima",
+            "cat": "Lain-lain",
+            "src": "SP Bubun",
+            "val": 244000
+          },
+          {
+            "item": "roti warakas",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 21000
+          },
+          {
+            "item": "telor",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 38000
+          }
+        ]
+      },
+      {
+        "d": "30 Okt",
+        "t": 38000,
+        "items": [
+          {
+            "item": "warung adem sari dll",
+            "cat": "Minuman",
+            "src": "SP Baba",
+            "val": 22000
+          },
+          {
+            "item": "kocek",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 5000
+          },
+          {
+            "item": "martel",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 5000
+          },
+          {
+            "item": "tahu",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 6000
+          }
+        ]
+      },
+      {
+        "d": "31 Okt",
+        "t": 263000,
+        "items": [
+          {
+            "item": "padang",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 87000
+          },
+          {
+            "item": "padang malam",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 80000
+          },
+          {
+            "item": "hari2",
+            "cat": "Lain-lain",
+            "src": "SP Bubun",
+            "val": 79000
+          },
+          {
+            "item": "kelapa parut",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 13000
+          },
+          {
+            "item": "lupa beli apa",
+            "cat": "Lain-lain",
+            "src": "SP Bubun",
+            "val": 4000
+          }
+        ]
+      },
+      {
+        "d": "1 Nov",
+        "t": 256000,
+        "items": [
+          {
+            "item": "air minum",
+            "cat": "Minuman",
+            "src": "SP Bubun",
+            "val": 3000
+          },
+          {
+            "item": "hari hari",
+            "cat": "Lain-lain",
+            "src": "SP Bubun",
+            "val": 105000
+          },
+          {
+            "item": "paket",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 34000
+          },
+          {
+            "item": "sapu",
+            "cat": "Rumah Tangga",
+            "src": "SP Bubun",
+            "val": 38000
+          },
+          {
+            "item": "tahu pedes",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 6000
+          },
+          {
+            "item": "teh2an",
+            "cat": "Minuman",
+            "src": "Yup Bubun",
+            "val": 70000
+          }
+        ]
+      },
+      {
+        "d": "2 Nov",
+        "t": 53000,
+        "items": [
+          {
+            "item": "pancong",
+            "cat": "Jajan",
+            "src": "SP Baba",
+            "val": 10000
+          },
+          {
+            "item": "batagor",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 10000
+          },
+          {
+            "item": "bensin",
+            "cat": "Transport",
+            "src": "SP Bubun",
+            "val": 33000
+          }
+        ]
+      },
+      {
+        "d": "3 Nov",
+        "t": 132500,
+        "items": [
+          {
+            "item": "hansaplas",
+            "cat": "Kesehatan",
+            "src": "SP Baba",
+            "val": 7500
+          },
+          {
+            "item": "seblak",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 66000
+          },
+          {
+            "item": "kuku bami",
+            "cat": "Kesehatan",
+            "src": "SP Bubun",
+            "val": 6000
+          },
+          {
+            "item": "mie",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 38000
+          },
+          {
+            "item": "warung",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 15000
+          }
+        ]
+      },
+      {
+        "d": "4 Nov",
+        "t": 274000,
+        "items": [
+          {
+            "item": "jajan alfa",
+            "cat": "Jajan",
+            "src": "SP Baba",
+            "val": 40000
+          },
+          {
+            "item": "liquid",
+            "cat": "Kantong Baba",
+            "src": "SP Baba",
+            "val": 160000
+          },
+          {
+            "item": "warung dan gorengan",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 12000
+          },
+          {
+            "item": "neuralgin migra",
+            "cat": "Kesehatan",
+            "src": "SP Bubun",
+            "val": 23000
+          },
+          {
+            "item": "telur es teh",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 39000
+          }
+        ]
+      },
+      {
+        "d": "5 Nov",
+        "t": 140500,
+        "items": [
+          {
+            "item": "sanqua",
+            "cat": "Minuman",
+            "src": "SP Baba",
+            "val": 12000
+          },
+          {
+            "item": "wow spageti",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 14000
+          },
+          {
+            "item": "coklat permen",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 16000
+          },
+          {
+            "item": "hotdog",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 20000
+          },
+          {
+            "item": "kondm",
+            "cat": "Lain-lain",
+            "src": "SP Bubun",
+            "val": 26000
+          },
+          {
+            "item": "tahu",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 10500
+          },
+          {
+            "item": "telur coklat",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 42000
+          }
+        ]
+      },
+      {
+        "d": "6 Nov",
+        "t": 542000,
+        "items": [
+          {
+            "item": "hansip tartun",
+            "cat": "Lain-lain",
+            "src": "CC BCA (Tartun)",
+            "val": 100000
+          },
+          {
+            "item": "permen roti",
+            "cat": "Jajan",
+            "src": "SP Baba",
+            "val": 31000
+          },
+          {
+            "item": "sambel",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 20000
+          },
+          {
+            "item": "sate",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 12000
+          },
+          {
+            "item": "ayam",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 254000
+          },
+          {
+            "item": "es teh coklat",
+            "cat": "Minuman",
+            "src": "SP Bubun",
+            "val": 9000
+          },
+          {
+            "item": "roscik",
+            "cat": "Lain-lain",
+            "src": "SP Bubun",
+            "val": 116000
+          }
+        ]
+      },
+      {
+        "d": "7 Nov",
+        "t": 109500,
+        "items": [
+          {
+            "item": "mie gacoan (cek lagi)",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 75000
+          },
+          {
+            "item": "warung",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 16500
+          },
+          {
+            "item": "warung obt nymuk",
+            "cat": "Rumah Tangga",
+            "src": "SP Baba",
+            "val": 18000
+          }
+        ]
+      },
+      {
+        "d": "9 Nov",
+        "t": 199000,
+        "items": [
+          {
+            "item": "anti nyamuk",
+            "cat": "Rumah Tangga",
+            "src": "SP Baba",
+            "val": 56000
+          },
+          {
+            "item": "laundry",
+            "cat": "Rumah Tangga",
+            "src": "SP Baba",
+            "val": 110000
+          },
+          {
+            "item": "nasgor",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 15000
+          },
+          {
+            "item": "watreg",
+            "cat": "Tagihan",
+            "src": "SP Baba",
+            "val": 18000
+          }
+        ]
+      },
+      {
+        "d": "10 Nov",
+        "t": 111500,
+        "items": [
+          {
+            "item": "nasduk",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 28000
+          },
+          {
+            "item": "naspad",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 55000
+          },
+          {
+            "item": "warung",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 11500
+          },
+          {
+            "item": "watreg",
+            "cat": "Tagihan",
+            "src": "SP Baba",
+            "val": 17000
+          }
+        ]
+      },
+      {
+        "d": "11 Nov",
+        "t": 60000,
+        "items": [
+          {
+            "item": "padang",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 50000
+          },
+          {
+            "item": "paket dadakan",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 10000
+          }
+        ]
+      },
+      {
+        "d": "12 Nov",
+        "t": 128000,
+        "items": [
+          {
+            "item": "ayam sipaman",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 50000
+          },
+          {
+            "item": "wakrop ayam",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 48000
+          },
+          {
+            "item": "wardah",
+            "cat": "Skincare",
+            "src": "SP Bubun",
+            "val": 30000
+          }
+        ]
+      },
+      {
+        "d": "13 Nov",
+        "t": 1650000,
+        "items": [
+          {
+            "item": "listrik",
+            "cat": "Tagihan",
+            "src": "SP Baba",
+            "val": 989000
+          },
+          {
+            "item": "padang",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 75000
+          },
+          {
+            "item": "pdam",
+            "cat": "Tagihan",
+            "src": "SP Baba",
+            "val": 212000
+          },
+          {
+            "item": "bensin",
+            "cat": "Transport",
+            "src": "SP Bubun",
+            "val": 12000
+          },
+          {
+            "item": "cilok kriwil",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 10000
+          },
+          {
+            "item": "martel",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 5000
+          },
+          {
+            "item": "prima",
+            "cat": "Lain-lain",
+            "src": "SP Bubun",
+            "val": 270000
+          },
+          {
+            "item": "sate",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 62000
+          },
+          {
+            "item": "tako2",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 15000
+          }
+        ]
+      },
+      {
+        "d": "14 Nov",
+        "t": 231000,
+        "items": [
+          {
+            "item": "liquid",
+            "cat": "Kantong Baba",
+            "src": "SP Baba",
+            "val": 144000
+          },
+          {
+            "item": "warung beli mie",
+            "cat": "Makanan",
+            "src": "SP Baba",
+            "val": 18000
+          },
+          {
+            "item": "bensin",
+            "cat": "Transport",
+            "src": "SP Bubun",
+            "val": 12000
+          },
+          {
+            "item": "nasgor",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 34000
+          },
+          {
+            "item": "telor",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 7000
+          },
+          {
+            "item": "tepung",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 10000
+          },
+          {
+            "item": "warung",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 6000
+          }
+        ]
+      },
+      {
+        "d": "16 Nov",
+        "t": 169000,
+        "items": [
+          {
+            "item": "es teh",
+            "cat": "Minuman",
+            "src": "SP Baba",
+            "val": 5000
+          },
+          {
+            "item": "bensin",
+            "cat": "Transport",
+            "src": "SP Bubun",
+            "val": 34000
+          },
+          {
+            "item": "donat",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 11000
+          },
+          {
+            "item": "es",
+            "cat": "Minuman",
+            "src": "SP Bubun",
+            "val": 12000
+          },
+          {
+            "item": "gas",
+            "cat": "Transport",
+            "src": "SP Bubun",
+            "val": 20000
+          },
+          {
+            "item": "nasgor",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 61000
+          },
+          {
+            "item": "otak2",
+            "cat": "Jajan",
+            "src": "SP Bubun",
+            "val": 20000
+          },
+          {
+            "item": "es teh",
+            "cat": "Minuman",
+            "src": "Yup Bubun",
+            "val": 6000
+          }
+        ]
+      },
+      {
+        "d": "19 Nov",
+        "t": 212000,
+        "items": [
+          {
+            "item": "cireng",
+            "cat": "Jajan",
+            "src": "SP Baba",
+            "val": 10000
+          },
+          {
+            "item": "internet",
+            "cat": "Tagihan",
+            "src": "SP Baba",
+            "val": 195000
+          },
+          {
+            "item": "martabak telor",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 7000
+          }
+        ]
+      },
+      {
+        "d": "23 Nov",
+        "t": 10000,
+        "items": [
+          {
+            "item": "belanja warung",
+            "cat": "Lain-lain",
+            "src": "SP Bubun",
+            "val": 10000
+          }
+        ]
+      },
+      {
+        "d": "24 Nov",
+        "t": 25000,
+        "items": [
+          {
+            "item": "sirup",
+            "cat": "Minuman",
+            "src": "SP Bubun",
+            "val": 15000
+          },
+          {
+            "item": "nanas",
+            "cat": "Makanan",
+            "src": "SP Bubun",
+            "val": 10000
+          }
+        ]
+      }
+    ],
+    "cicilan": [
+      {
+        "name": "HP Poco (2 unit)",
+        "src": "Shopee Paylater Baba",
+        "val": 1079000,
+        "di": "Belanja SP Baba"
+      },
+      {
+        "name": "HP Poco (1 unit)",
+        "src": "BCA",
+        "val": 550000,
+        "di": "Pos cicilan"
+      }
+    ],
+    "tetap": [
+      {
+        "name": "Jatah istri",
+        "kat": "Keluarga",
+        "val": 500000,
+        "note": "Dibayar SP Bubun"
+      },
+      {
+        "name": "Jatah anak (pampers, susu)",
+        "kat": "Keluarga",
+        "val": 1000000,
+        "note": "Dibayar SP Bubun"
+      },
+      {
+        "name": "Jajan adek",
+        "kat": "Keluarga",
+        "val": 1000000,
+        "note": "Tetap Rp1.000.000/bulan"
+      },
+      {
+        "name": "WiFi",
+        "kat": "Internet",
+        "val": 195000,
+        "note": "Terbayar via SP Baba (19 Nov)"
+      }
+    ]
+  }
+}
