@@ -1,0 +1,214 @@
+---
+import finance from "../data/finance.json";
+
+const keys = Object.keys(finance);
+const current = keys[0];
+---
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keuangan — Rekap Periode 24-ke-24</title>
+<style is:inline>
+  :root{
+    --bg:#faf9f6; --ink:#191713; --ink2:#5c574e; --line:#e4e0d7;
+    --card:#ffffff; --accent:#0f5d4a; --accent2:#c26a2a; --ok:#1a7a5e; --chip:#f1eee7;
+    --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--ink);font:16px/1.65 var(--sans);-webkit-font-smoothing:antialiased}
+  .wrap{max-width:980px;margin:0 auto;padding:0 24px}
+
+  header{border-bottom:1px solid var(--line);padding:28px 0 22px}
+  .kicker{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h1{font-weight:700;font-size:clamp(28px,5vw,42px);line-height:1.14;margin:10px 0 6px;letter-spacing:-.02em}
+  .sub{color:var(--ink2);font-size:15px}
+
+  .toggle{display:inline-flex;border:1px solid var(--line);border-radius:999px;background:var(--card);margin-top:20px;overflow:hidden}
+  .toggle button{border:0;background:transparent;font:600 13px var(--sans);padding:9px 18px;cursor:pointer;color:var(--ink2)}
+  .toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
+  .toggle button:not([aria-pressed="true"]):hover{color:var(--ink)}
+
+  .hero{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-bottom:1px solid var(--line)}
+  .stat{padding:30px 26px;border-left:1px solid var(--line)}
+  .stat:first-child{border-left:0;padding-left:0}
+  .stat .label{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink2)}
+  .stat .val{font-weight:700;font-size:clamp(23px,3.2vw,31px);margin-top:8px;letter-spacing:-.015em}
+  .stat .note{font-size:13px;color:var(--ink2);margin-top:2px}
+  .bar{height:5px;background:var(--chip);border-radius:99px;margin-top:14px;overflow:hidden}
+  .bar>span{display:block;height:100%;background:var(--accent);border-radius:99px}
+
+  section{padding:44px 0 10px}
+  h2{font-weight:700;font-size:24px;margin-bottom:4px;letter-spacing:-.01em}
+  section>p.lede{color:var(--ink2);font-size:14.5px;margin-bottom:24px;max-width:60ch}
+
+  .pos-table{width:100%;border-collapse:collapse;font-size:15px}
+  .pos-table th{text-align:left;font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);font-weight:600;padding:10px 8px;border-bottom:1px solid var(--ink)}
+  .pos-table td{padding:11px 8px;border-bottom:1px solid var(--line)}
+  .pos-table td.num,.pos-table th.num{text-align:right;font-variant-numeric:tabular-nums}
+  .pos-table tr.total td{border-top:2px solid var(--ink);border-bottom:0;font-weight:600}
+  .pos-table tr.rest td{color:var(--ok);font-weight:600;border-bottom:0}
+  .pos-table td small{color:var(--ink2);display:block;font-size:12.5px}
+
+  .charts{display:grid;grid-template-columns:1.15fr 1fr;gap:34px;align-items:start}
+  .cat-row{display:grid;grid-template-columns:1fr auto auto;gap:14px;align-items:center;padding:9px 0;border-bottom:1px solid var(--line);font-size:14.5px}
+  .cat-row:last-child{border-bottom:0}
+  .cat-row .name{font-weight:500}
+  .cat-row .amt{font-variant-numeric:tabular-nums;color:var(--ink2)}
+  .cat-row .pct{font-variant-numeric:tabular-nums;font-weight:600;min-width:52px;text-align:right}
+  .cat-track{grid-column:1/-1;height:4px;background:var(--chip);border-radius:99px;overflow:hidden}
+  .cat-track>span{display:block;height:100%;background:var(--accent)}
+
+  .daily svg{width:100%;height:auto;display:block}
+  .daily-note{font-size:13px;color:var(--ink2);margin-top:10px}
+
+  .cards2{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px 24px 18px}
+  .card h3{font-size:15px;font-weight:600;margin-bottom:14px}
+  .card table{width:100%;border-collapse:collapse;font-size:14px}
+  .card td{padding:8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+  .card tr:last-child td{border-bottom:0}
+  .card td.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  .card td small{color:var(--ink2);display:block;font-size:12px}
+  .card .tfoot{font-weight:600;border-top:2px solid var(--ink);margin-top:4px}
+
+  .days{display:flex;flex-direction:column;gap:10px}
+  .day{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+  .day>summary{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 18px;cursor:pointer;font-size:14.5px;font-weight:500;list-style:none}
+  .day>summary::-webkit-details-marker{display:none}
+  .day>summary::after{content:"";width:9px;height:9px;border-right:1.6px solid var(--ink2);border-bottom:1.6px solid var(--ink2);transform:rotate(45deg);transition:transform .18s;flex:none}
+  .day[open]>summary::after{transform:rotate(225deg)}
+  .day[open]>summary{border-bottom:1px solid var(--line)}
+  .day .items{width:100%;border-collapse:collapse;font-size:13.5px}
+  .day .items td{padding:8px 18px;border-bottom:1px solid var(--line)}
+  .day .items tr:last-child td{border-bottom:0}
+  .day .items td.num{text-align:right;font-variant-numeric:tabular-nums}
+  .day .items .cat{color:var(--ink2);font-size:12.5px}
+  .day .items .src{color:var(--ink2);font-size:12.5px;white-space:nowrap}
+  .day .day-total{color:var(--ink2);font-weight:600;font-variant-numeric:tabular-nums;white-space:nowrap}
+
+  .foot{border-top:1px solid var(--line);margin-top:54px;padding:26px 0 44px;color:var(--ink2);font-size:13px}
+
+  @media (max-width:720px){
+    .hero{grid-template-columns:1fr}
+    .stat{border-left:0;border-top:1px solid var(--line);padding:22px 0 20px}
+    .stat:first-child{border-top:0;padding-top:26px}
+    .charts,.cards2{grid-template-columns:1fr}
+    .wrap{padding:0 18px}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <span class="kicker">Keuangan Pribadi</span>
+    <h1>Rekap 24-ke-24</h1>
+    <p class="sub">Periode dihitung dari tanggal gajian ke gajian berikutnya. Sumber: Rekap Keuangan di Notion — di-sync otomatis dari Notion saat build.</p>
+    <div class="toggle" role="group" aria-label="Pilih periode" id="toggle">
+      {keys.map((k) => <button type="button" data-key={k} aria-pressed={k === current ? "true" : "false"}>{finance[k].label}</button>)}
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="hero" id="hero"></div>
+
+  <section>
+    <h2>Ringkasan periode</h2>
+    <p class="lede">Dari gaji yang masuk sampai sisa uang. Cicilan HP Poco via Shopee Paylater digabung ke pos belanja SP Baba; jatah anak &amp; istri digabung ke belanja SP Bubun.</p>
+    <table class="pos-table" id="posTable"><tbody></tbody></table>
+  </section>
+
+  <section>
+    <h2>Ke mana uang pergi</h2>
+    <p class="lede">Pengeluaran harian dipecah per kategori — termasuk dari mana porsi terbesarnya.</p>
+    <div class="charts">
+      <div class="daily">
+        <svg id="dailyChart" viewBox="0 0 640 220" role="img" aria-label="Grafik pengeluaran harian"></svg>
+        <p class="daily-note">Pengeluaran per hari dalam periode aktif. Hari tanpa catatan = kosong di Notion.</p>
+      </div>
+      <div id="catList"></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Cicilan &amp; biaya tetap</h2>
+    <p class="lede">Yang pasti keluar tiap periode, sebelum belanja harian apa pun.</p>
+    <div class="cards2">
+      <div class="card"><h3>Cicilan tetap aktif</h3><table><tbody id="cicilan"></tbody></table></div>
+      <div class="card"><h3>Biaya tetap bulanan</h3><table><tbody id="tetap"></tbody></table></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Rekap per hari</h2>
+    <p class="lede">Klik tanggal untuk membuka rincian belanjanya.</p>
+    <div class="days" id="days"></div>
+  </section>
+
+  <footer class="foot">
+    <p>Catatan sumber: semua angka ditarik otomatis dari halaman “Rekap Keuangan” di Notion setiap build. Item “(cek lagi)” masih perlu konfirmasi nominal. Tartun = kartu kredit BCA (paylater). Kantong Baba = jatah pribadi Septa.</p>
+  </footer>
+</div>
+
+<script define:vars={{ finance, keys, current }}>
+  const rp = (n) => "Rp" + n.toLocaleString("id-ID");
+  const el = (id) => document.getElementById(id);
+
+  function render(key){
+    const d = finance[key];
+    const spent = d.pos.slice(1).reduce((a,p) => a+p.val, 0);
+
+    el("hero").innerHTML = `
+      <div class="stat"><div class="label">Gaji periode</div><div class="val">${rp(d.gaji)}</div><div class="note">${d.label}</div></div>
+      <div class="stat"><div class="label">Total beban</div><div class="val">${rp(spent)}</div><div class="note">termasuk cicilan &amp; paylater</div>
+        <div class="bar"><span style="width:${(spent/d.gaji*100).toFixed(1)}%"></span></div></div>
+      <div class="stat"><div class="label">Sisa</div><div class="val" style="color:var(--ok)">${rp(d.sisa)}</div><div class="note">${(d.sisa/d.gaji*100).toFixed(1)}% dari gaji</div></div>`;
+
+    el("posTable").querySelector("tbody").innerHTML = d.pos.map(p => `
+      <tr><td>${p.name}${p.note ? `<small>${p.note}</small>` : ""}</td><td class="num">${rp(p.val)}</td></tr>`).join("")
+      + `<tr class="total"><td>Total beban</td><td class="num">${rp(spent)}</td></tr>
+         <tr class="rest"><td>Sisa</td><td class="num">${rp(d.sisa)}</td></tr>`;
+
+    const maxCat = Math.max(...d.kategori.map(c => c.val));
+    el("catList").innerHTML = d.kategori.map(c => `
+      <div class="cat-row"><span class="name">${c.name}</span><span class="amt">${rp(c.val)}</span><span class="pct">${c.pct.toLocaleString("id-ID")}%</span>
+        <span class="cat-track"><span style="width:${(c.val/maxCat*100).toFixed(1)}%"></span></span></div>`).join("");
+
+    const W=640,H=220,padL=8,padB=30,padT=14;
+    const maxV = Math.max(...d.daily.map(x => x.t));
+    const bw = (W-padL*2)/d.daily.length;
+    const bars = d.daily.map((x,i) => {
+      const h = Math.max(2, x.t/maxV*(H-padT-padB-18));
+      const bx = padL + i*bw + bw*0.14, w = bw*0.72;
+      const by = H-padB-h;
+      const lblEvery = Math.ceil(d.daily.length/10);
+      const fill = x.t===maxV ? "var(--accent2)" : "var(--accent)";
+      return `<rect x="${bx.toFixed(1)}" y="${by.toFixed(1)}" width="${w.toFixed(1)}" height="${h.toFixed(1)}" rx="2.5" fill="${fill}" opacity="${x.t===maxV?1:0.88}"><title>${x.d}: ${rp(x.t)}</title></rect>`
+        + (i%lblEvery===0 ? `<text x="${(bx+w/2).toFixed(1)}" y="${H-12}" font-size="9.5" fill="var(--ink2)" text-anchor="middle">${x.d.replace(" 20","’")}</text>` : "");
+    }).join("");
+    el("dailyChart").innerHTML = bars + `<text x="${padL}" y="${padT+2}" font-size="11" fill="var(--ink2)">puncak: ${rp(maxV)}</text>`;
+
+    el("cicilan").innerHTML = d.cicilan.map(c => `<tr><td>${c.name}<small>${c.src} · dihitung di ${c.di}</small></td><td class="num">${rp(c.val)}</td></tr>`).join("");
+    el("tetap").innerHTML = d.tetap.map(t => `<tr><td>${t.name}<small>${t.kat} · ${t.note}</small></td><td class="num">${rp(t.val)}</td></tr>`)
+      .join("") + `<tr class="tfoot"><td>Total</td><td class="num">${rp(d.tetap.reduce((a,t) => a+t.val, 0))}</td></tr>`;
+
+    el("days").innerHTML = d.daily.slice().reverse().map(day => `
+      <details class="day"><summary><span>${day.d}</span><span class="day-total">${rp(day.t)}</span></summary>
+        ${(day.items ?? []).length ? `<table class="items"><tbody>${day.items.map(it =>
+          `<tr><td>${it.item}<span class="cat"> · ${it.cat}</span></td><td class="src">${it.src}</td><td class="num">${rp(it.val)}</td></tr>`).join("")}</tbody></table>`
+        : `<table class="items"><tbody><tr><td style="color:var(--ink2)">Rincian per item belum ada di Notion untuk hari ini — hanya total.</td></tr></tbody></table>`}
+      </details>`).join("");
+
+    document.querySelectorAll("#toggle button").forEach(b =>
+      b.setAttribute("aria-pressed", String(b.dataset.key === key)));
+  }
+
+  document.querySelectorAll("#toggle button").forEach(b =>
+    b.addEventListener("click", () => render(b.dataset.key)));
+  render(current);
+</script>
+</body>
+</html>
