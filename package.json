@@ -1,0 +1,16 @@
+{
+  "name": "finance-rekap",
+  "type": "module",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "sync": "node scripts/sync-notion.mjs"
+  },
+  "dependencies": {
+    "@notionhq/client": "^5.0.0",
+    "astro": "^5.16.0"
+  }
+}
