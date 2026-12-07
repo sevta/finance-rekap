@@ -5,8 +5,8 @@ import { mkdir, writeFile } from "node:fs/promises";
 
 const token = process.env.NOTION_TOKEN;
 if (!token) {
-  console.error("NOTION_TOKEN is not set. Create a Notion integration, share the pages with it, and export NOTION_TOKEN.");
-  process.exit(1);
+  console.warn("NOTION_TOKEN is not set — keeping the committed src/data/finance.json.");
+  process.exit(0);
 }
 
 const PAGES = [
@@ -99,10 +99,9 @@ for (const p of PAGES) {
       }
       md += '<table header-row="true">\n' + rows.map((r) => "<tr>\n" + r.map((c) => `<td>${c}</td>`).join("\n") + "\n</tr>\n").join("") + "</table>\n\n";
     }
-    if (b.type === "toggle" || b.type === "details") {
+    if (b.type === "toggle") {
       const kids = await notion.blocks.children.list({ block_id: b.id, page_size: 200 });
-      const rich = b.type === "toggle" ? b.toggle.rich_text : (b.details?.rich_text ?? []);
-      const head = rich.map((t) => t.plain_text).join("");
+      const head = b.toggle.rich_text.map((t) => t.plain_text).join("");
       let inner = "";
       for (const k of kids.results) {
         if (k.type === "table") {
