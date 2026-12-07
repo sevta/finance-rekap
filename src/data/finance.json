@@ -10,14 +10,14 @@
         "note": null
       },
       {
-        "name": "Cicilan tetap",
+        "name": "Cicilan tetap (BCA Rp550.000 + Jago Rp550.000, di luar paylater)",
         "val": 1100000,
-        "note": "BCA Rp550.000 + Jago Rp550.000 (di luar paylater)"
+        "note": null
       },
       {
-        "name": "Biaya tetap",
+        "name": "Biaya tetap (jajan adek Rp1.000.000 + WiFi Rp240.000)",
         "val": 1240000,
-        "note": "Jajan adek Rp1.000.000 + WiFi Rp240.000"
+        "note": null
       },
       {
         "name": "Pengeluaran harian (cash/BCA)",
@@ -27,12 +27,12 @@
       {
         "name": "Belanja SP Paylater Baba",
         "val": 5482500,
-        "note": "termasuk cicilan HP Poco Rp1.079.000"
+        "note": "incl. cicilan HP Poco Rp1.079.000"
       },
       {
         "name": "Belanja SP Paylater Bubun",
         "val": 2541000,
-        "note": "termasuk jatah anak + istri Rp1.500.000 + cicilan Rp300.000"
+        "note": "incl. jatah anak + istri Rp1.500.000 + cicilan Rp300.000"
       },
       {
         "name": "Belanja Yup Baba",
@@ -94,63 +94,13 @@
       {
         "name": "Kesehatan",
         "val": 55000,
-        "pct": 1
+        "pct": 1.0
       }
     ],
     "daily": [
       {
-        "d": "24 Nov",
-        "t": 427500,
-        "items": []
-      },
-      {
-        "d": "25 Nov",
-        "t": 510000,
-        "items": []
-      },
-      {
-        "d": "26 Nov",
-        "t": 73000,
-        "items": []
-      },
-      {
-        "d": "27 Nov",
-        "t": 131000,
-        "items": []
-      },
-      {
-        "d": "28 Nov",
-        "t": 260000,
-        "items": []
-      },
-      {
-        "d": "29 Nov",
-        "t": 237000,
-        "items": []
-      },
-      {
-        "d": "30 Nov",
-        "t": 589000,
-        "items": []
-      },
-      {
-        "d": "1 Des",
-        "t": 361500,
-        "items": []
-      },
-      {
-        "d": "2 Des",
-        "t": 239000,
-        "items": []
-      },
-      {
-        "d": "3 Des",
-        "t": 67000,
-        "items": []
-      },
-      {
-        "d": "4 Des",
-        "t": 101000,
+        "d": "6 Des",
+        "t": 1578000,
         "items": []
       },
       {
@@ -159,8 +109,73 @@
         "items": []
       },
       {
-        "d": "6 Des",
-        "t": 1578000,
+        "d": "4 Des",
+        "t": 101000,
+        "items": []
+      },
+      {
+        "d": "3 Des",
+        "t": 67000,
+        "items": []
+      },
+      {
+        "d": "2 Des",
+        "t": 239000,
+        "items": []
+      },
+      {
+        "d": "1 Des",
+        "t": 361500,
+        "items": []
+      },
+      {
+        "d": "30 Nov",
+        "t": 589000,
+        "items": []
+      },
+      {
+        "d": "29 Nov",
+        "t": 237000,
+        "items": []
+      },
+      {
+        "d": "28 Nov",
+        "t": 260000,
+        "items": []
+      },
+      {
+        "d": "27 Nov",
+        "t": 131000,
+        "items": []
+      },
+      {
+        "d": "26 Nov",
+        "t": 73000,
+        "items": []
+      },
+      {
+        "d": "25 Nov",
+        "t": 510000,
+        "items": []
+      },
+      {
+        "d": "24 Nov",
+        "t": 427500,
+        "items": []
+      },
+      {
+        "d": "23 Nov",
+        "t": 91000,
+        "items": []
+      },
+      {
+        "d": "22 Nov",
+        "t": 83000,
+        "items": []
+      },
+      {
+        "d": "21 Nov",
+        "t": 190000,
         "items": []
       }
     ],
@@ -195,25 +210,25 @@
         "name": "Jatah istri",
         "kat": "Keluarga",
         "val": 500000,
-        "note": "Dibayar SP Bubun"
+        "note": "Dibayar SP Bubun — masuk belanja SP Bubun di rekap"
       },
       {
         "name": "Jatah anak (pampers, susu)",
         "kat": "Keluarga",
         "val": 1000000,
-        "note": "Dibayar SP Bubun"
+        "note": "Dibayar SP Bubun — masuk belanja SP Bubun di rekap"
       },
       {
         "name": "Jajan adek",
         "kat": "Keluarga",
         "val": 1000000,
-        "note": "Tetap Rp1.000.000/bulan"
+        "note": "Asumsi tetap Rp1.000.000/bulan"
       },
       {
         "name": "WiFi",
         "kat": "Internet",
         "val": 240000,
-        "note": "Anggaran rutin"
+        "note": "Anggaran rutin bulanan"
       }
     ]
   },
@@ -228,14 +243,14 @@
         "note": null
       },
       {
-        "name": "Cicilan tetap",
+        "name": "Cicilan tetap (BCA, di luar paylater)",
         "val": 550000,
-        "note": "BCA (di luar paylater)"
+        "note": null
       },
       {
-        "name": "Biaya tetap",
+        "name": "Biaya tetap (jajan adek, WiFi terbayar via SP Baba)",
         "val": 1000000,
-        "note": "Jajan adek (WiFi terbayar via SP Baba)"
+        "note": null
       },
       {
         "name": "Pengeluaran harian (cash/BCA)",
@@ -245,12 +260,12 @@
       {
         "name": "Belanja SP Paylater Baba",
         "val": 4846500,
-        "note": "termasuk cicilan HP Poco Rp1.079.000 & internet Rp195.000"
+        "note": "incl. cicilan HP Poco Rp1.079.000 & internet Rp195.000"
       },
       {
         "name": "Belanja SP Paylater Bubun",
         "val": 4328500,
-        "note": "termasuk jatah anak + istri Rp1.500.000"
+        "note": "incl. jatah anak + istri Rp1.500.000"
       },
       {
         "name": "Belanja Yup Baba",
@@ -866,7 +881,7 @@
         "t": 199000,
         "items": [
           {
-            "item": "anti nyamuk",
+            "item": "beli anti nyamuk",
             "cat": "Rumah Tangga",
             "src": "SP Baba",
             "val": 56000
@@ -1154,7 +1169,7 @@
         "t": 10000,
         "items": [
           {
-            "item": "belanja warung",
+            "item": "belanja warung (SP Bubun)",
             "cat": "Lain-lain",
             "src": "SP Bubun",
             "val": 10000
@@ -1199,25 +1214,25 @@
         "name": "Jatah istri",
         "kat": "Keluarga",
         "val": 500000,
-        "note": "Dibayar SP Bubun"
+        "note": "Dibayar SP Bubun — masuk belanja SP Bubun di rekap"
       },
       {
         "name": "Jatah anak (pampers, susu)",
         "kat": "Keluarga",
         "val": 1000000,
-        "note": "Dibayar SP Bubun"
+        "note": "Dibayar SP Bubun — masuk belanja SP Bubun di rekap"
       },
       {
         "name": "Jajan adek",
         "kat": "Keluarga",
         "val": 1000000,
-        "note": "Tetap Rp1.000.000/bulan"
+        "note": "Asumsi tetap Rp1.000.000/bulan"
       },
       {
         "name": "WiFi",
         "kat": "Internet",
         "val": 195000,
-        "note": "Terbayar via SP Baba (19 Nov)"
+        "note": "Terbayar via SP Baba (19 Nov 2026) — masuk belanja SP Baba di rekap"
       }
     ]
   }
